@@ -11,7 +11,9 @@ CLI Command
 
 ## Change log
 
-### v1.1.4 
+### v1.1.5 
+
+### v1.1.4
  - `PackageName` 包名校验 支持 `-[a-z]`
 
 ### v1.1.3
