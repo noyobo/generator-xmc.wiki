@@ -13,6 +13,7 @@ CLI Command
 
 ### v1.1.4 
  - `PackageName` 包名校验 支持 `-[a-z]`
+
 ### v1.1.3
  - `.js .xtpl .less` 独立打包
  - `.js .xtpl .less` 独立watach
