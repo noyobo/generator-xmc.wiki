@@ -1,5 +1,8 @@
 Welcome to the generator-xmc wiki!
 
+[快速上手](快速上手)
+
+
 ```
 CLI Command
     $ gulp
