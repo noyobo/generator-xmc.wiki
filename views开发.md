@@ -8,10 +8,10 @@
 
 ```javascript
 var a = require('./mods/a');
-var hello = require('./views/hello-render')
+var hello = require('./views/hello-render') // 一定要加上 -render !
 
 module.exports = function() {
-    var html = hello({name:'noyobo'})
+    var html = hello({name:'world'})
     alert(html)
     a.init();
     if ('@DEBUG@') {
