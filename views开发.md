@@ -19,3 +19,5 @@ module.exports = function() {
     };
 }
 ```
+
+> 如果你使用的是 sulime text 推荐 : https://sublime.wbond.net/packages/Xtemplate 语法高亮插件
