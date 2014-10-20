@@ -9,3 +9,14 @@ $ gem install compass
 ```
 
 如果你看到类似的 `ERROR:  Could not find a valid gem` 的错误提示, 请参照 https://github.com/jekyll/jekyll/issues/1409 更改 gem sources
+
+
+```bash
+➜  ~  gem list compass  # 查看 compass 安装情况
+
+*** LOCAL GEMS ***
+
+compass (1.0.1)
+compass-core (1.0.1)
+compass-import-once (1.0.5)
+```
