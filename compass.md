@@ -1,0 +1,1 @@
+- https://github.com/jekyll/jekyll/issues/1409
