@@ -12,7 +12,7 @@ $ gem install compass
 
 
 ```bash
-➜  ~  gem list compass  # 查看 compass 安装情况
+$ gem list compass  # 查看 compass 安装情况
 
 *** LOCAL GEMS ***
 
