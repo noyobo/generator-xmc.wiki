@@ -1,4 +1,4 @@
-## Install
+## Install http://compass-style.org/
 请确认本地已安装:
 - ruby
 - compass
