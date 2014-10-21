@@ -3,7 +3,6 @@
 - ruby
 - compass
 
-> 推荐阅读: http://www.ruanyifeng.com/blog/2012/11/compass.html
 ```
 $ gem update --system
 $ gem install compass
@@ -20,3 +19,7 @@ compass (1.0.1)
 compass-core (1.0.1)
 compass-import-once (1.0.5)
 ```
+
+## compass 用法指南
+
+> 推荐阅读: http://www.ruanyifeng.com/blog/2012/11/compass.html
