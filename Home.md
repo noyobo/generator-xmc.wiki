@@ -22,5 +22,6 @@ XMC 一套符合 KISSY `1.4.x` 项目构建工具, 使用`gulp`打包代码.
 - https://github.com/yiminghe/xtemplate-on-browser 
 - [commonJS](http://wiki.commonjs.org/wiki/Modules/1.0)规范[中文](http://weizhifeng.net/commonjs-module-1.0-specification.html)
 - http://www.jshint.com/docs/options/ jshint代码校验
+- http://compass-style.org/ compass
 
 > 让你在使用中更加愉快
