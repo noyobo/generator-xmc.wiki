@@ -23,3 +23,7 @@ compass-import-once (1.0.5)
 ## compass 用法指南
 
 > 推荐阅读: http://www.ruanyifeng.com/blog/2012/11/compass.html
+
+## [gulp-compass-compile](https://www.npmjs.org/package/gulp-compass-compile)
+
+基于 `gulp-compass-compile` 构建 scss 
