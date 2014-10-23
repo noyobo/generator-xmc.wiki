@@ -26,4 +26,4 @@ compass-import-once (1.0.5)
 
 ## [gulp-compass-compile](https://www.npmjs.org/package/gulp-compass-compile)
 
-基于 `gulp-compass-compile` 构建 scss 
+基于 `gulp-compass-compile` 构建 scss

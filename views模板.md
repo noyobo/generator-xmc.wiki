@@ -4,7 +4,7 @@
 
 开发中 require `views` 需要引用 `../views/t-render`
 
-比如: 
+比如:
 
 ```javascript
 var a = require('./mods/a');
@@ -20,4 +20,4 @@ module.exports = function() {
 }
 ```
 
-> 如果你使用的是 sulime text 推荐 : https://sublime.wbond.net/packages/Xtemplate 语法高亮插件
+> 如果你使用的是 sublime text 推荐 : https://sublime.wbond.net/packages/Xtemplate 语法高亮插件
