@@ -10,6 +10,16 @@ $ gem install compass
 
 如果你看到类似的 `ERROR:  Could not find a valid gem` 的错误提示, 请参照 https://github.com/jekyll/jekyll/issues/1409 更改 gem sources
 
+使用淘宝的镜像
+```bash
+$ gem sources --remove http://rubygems.org/
+$ gem sources -a http://ruby.taobao.org/
+$ gem sources -l
+*** CURRENT SOURCES ***
+http://ruby.taobao.org    
+$ gem install rack 
+```
+
 ```bash
 $ gem list compass  # 查看 compass 安装情况
 
